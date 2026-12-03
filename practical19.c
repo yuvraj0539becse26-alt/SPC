@@ -1,4 +1,4 @@
-Remove duplicates from sorted array 
+//Remove duplicates from sorted array //
 
 #include <stdio.h>
 /* Include other headers as needed */
