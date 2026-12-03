@@ -1,4 +1,4 @@
-Count Vowels , consonants , digits and spaces (character array)
+//Count Vowels , consonants , digits and spaces (character array)//
 
 #include <stdio.h>
 #include <ctype.h>
